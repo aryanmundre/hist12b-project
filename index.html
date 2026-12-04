@@ -652,7 +652,7 @@
           name: 'Ritu Mahajan Estes',
           description: 'Estes currently leads Public Counsel’s Community Development Project, providing public-interest legal support. Following the 2024 street vending resolution, she emphasized that local pushback or commercial protectionism cannot legally serve as grounds to ban sidewalk merchants. Her broader efforts center on delivering multilingual legal assistance to lower-income entrepreneurs throughout Los Angeles County.',
           status: 'Recording to be added',
-          embedUrl: '',
+          embedUrl: 'https://player.vimeo.com/video/1252805214?h=f34fd9bd57&autopause=0&player_id=0&app_id=58479',
           watchUrl: '',
           sources: [
             { url: 'https://publiccounsel.org/staff/ritu-estes/', text: 'Read Ritu Mahajan Estes’s Public Counsel bio' },
@@ -1178,7 +1178,9 @@
           player.className = videoWindow.className;
           player.title = `Video interview with ${name}`;
           player.loading = 'lazy';
+          player.allow = 'autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share';
           player.allowFullscreen = true;
+          player.referrerPolicy = 'strict-origin-when-cross-origin';
           player.src = embedUrl;
           videoWindow.replaceWith(player);
         }
