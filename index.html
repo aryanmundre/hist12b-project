@@ -264,6 +264,35 @@
       max-width: 68ch;
     }
 
+    .about-pullquote {
+      max-width: 34ch;
+      margin: 0 0 2.2rem;
+      padding: 1.1rem 0;
+      border-top: 3px solid #9b392a;
+      border-bottom: 1px solid #9b392a;
+    }
+
+    .about-pullquote blockquote {
+      margin: 0;
+    }
+
+    .section-about .about-pullquote p {
+      font-family: var(--display);
+      font-size: clamp(1.5rem, 3.6vw, 2.3rem);
+      line-height: 1.25;
+      letter-spacing: -.02em;
+      color: #9b392a;
+    }
+
+    .about-pullquote figcaption {
+      margin-top: .75rem;
+      font-family: var(--label);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
     .about-copy p + p {
       margin-top: 1em;
     }
@@ -608,9 +637,14 @@
           ink: '#fff',
           className: 'section-about',
           html: `
-            <small>HIST 12B · LOS ANGELES</small>
-
             <h2>Who gets to make a living on LA’s sidewalks?</h2>
+
+            <figure class="about-pullquote">
+              <blockquote>
+                <p>“It’s the public right-of-way, so it’s the commons. It’s the place for all of us.”</p>
+              </blockquote>
+              <figcaption>Doug Smith, Inclusive Action for the City</figcaption>
+            </figure>
 
             <div class="about-copy">
               <p class="lede">
@@ -634,6 +668,78 @@
                 Organizing gives vendors a way to shape some of the rules behind those risks together.
                 We look at what the campaign won and where the cost and paperwork of running a business
                 still fall on individual vendors.
+              </p>
+              <p>
+                In 2018, California passed Senate Bill 946, decriminalizing sidewalk vending throughout
+                the state. Six years later, following a lawsuit brought by street vendors and several
+                community organizations, Los Angeles repealed all seven of its no-vending zones. Why did
+                vendors have to fight for the right to work in these areas years after the state had
+                already decriminalized their occupation?
+              </p>
+              <p>
+                This is one of the questions we sought to explore through our interviews with Doug Smith
+                of Inclusive Action for the City and Ritu Mahajan Estes of Public Counsel. Both attorneys
+                have been involved in advocating for street vendors in Los Angeles. Through their accounts,
+                we hoped to better understand how vendors organized, what obstacles they encountered, and
+                how they responded when their efforts to change local policy were unsuccessful.
+              </p>
+              <p>
+                In our interview, Smith describes a longstanding contradiction in Los Angeles’s
+                relationship with street vending. While street food has been a celebrated part of the
+                city’s culture for generations, Smith recalls how “the city would export this street food
+                culture to the world while at the same time harming and criminalizing street vendors every
+                day.” Even when city officials began considering legalization, there was considerable
+                disagreement over where vendors should be allowed to operate and who should have a say in
+                making that decision.
+              </p>
+              <p>
+                When asked who owns the sidewalk, Smith responded, “The sidewalk, I mean it’s the public
+                right-of-way, so it’s the commons. It’s the place for all of us.” Yet, as Smith recalls,
+                some of the proposals under consideration by the Los Angeles City Council would have
+                allowed adjacent property owners to prevent vendors from operating nearby. Under such a
+                proposal, private property owners would have had the authority to determine who could
+                conduct business on a public sidewalk. Other proposals would have limited the number of
+                vendors allowed on each block. While these discussions were taking place, the LA Street
+                Vendor Campaign was also working with legislators in Sacramento. By the time Los Angeles
+                adopted its vending ordinance, the passage of SB 946 had already ruled out some of the
+                restrictions the city had been considering.
+              </p>
+              <p>
+                SB 946, however, still allowed municipalities to restrict vending on the basis of public
+                health, safety, and welfare. While Smith acknowledges the need for some regulation of
+                sidewalk activity, he takes issue with instances in which “the idea of safety is misused
+                and weaponized against low-income communities of color and immigrant entrepreneurs who are
+                trying to make a living.” In discussing the establishment of no-vending zones in Los
+                Angeles, Smith attributes some of the opposition to vending to concerns over economic
+                competition.
+              </p>
+              <p>
+                On Hollywood Boulevard, where many vendors had worked for years and established
+                relationships with customers, vendors proposed creating a special vending district that
+                would accommodate both vendors and brick-and-mortar businesses. After more than a year of
+                unsuccessful negotiations, two vendors, Merlín Alvarado and Ruth Monroy, joined several
+                community organizations in filing a lawsuit challenging the city’s no-vending zones. At
+                the time of our interview, Smith explained that the new council member’s office was
+                working with vendors and brick-and-mortar businesses to develop a special vending district
+                much like the one vendors had originally proposed.
+              </p>
+              <p>
+                The distinction between the legal right to vend and the ability to safely earn a living
+                is particularly apparent in Smith’s discussion of recent immigration enforcement in Los
+                Angeles. The visibility of street vendors, whose livelihoods depend on working in public
+                spaces, leaves them especially vulnerable to immigration raids. As Smith explains, “they
+                face this terrible choice, either go to work and risk being violently abducted or stay
+                home and lose their livelihood and their ability to make a living.” Even vendors who
+                continue working, Smith notes, have seen their businesses suffer as customers have become
+                increasingly reluctant to go out in public.
+              </p>
+              <p>
+                Some of the most consequential efforts of the street vending movement are difficult to
+                identify from legislation alone. In looking at the ordinance ultimately adopted by Los
+                Angeles, for example, one could easily overlook the restrictions that vendors had
+                successfully prevented from becoming law. Similarly, the repeal of the city’s no-vending
+                zones in 2024 tells us little about the efforts vendors had already made to negotiate a
+                compromise before pursuing legal action.
               </p>
               <p class="about-question">
                 After decriminalization, what does it take to turn the legal right to vend into a stable livelihood?
