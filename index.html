@@ -411,6 +411,16 @@
       margin-top: 1.5rem;
     }
 
+    .history-overview p + p,
+    .section-org-history > p + p {
+      margin-top: 1em;
+    }
+
+    .section-org-history > p a {
+      color: inherit;
+      text-underline-offset: .25em;
+    }
+
     .section-org-history .organization-history {
       margin-top: 2.5rem;
       padding-top: 1.5rem;
@@ -630,23 +640,23 @@
       const INTERVIEWS = [
         {
           name: 'Doug Smith',
-          description: 'Doug Smith is interim CEO and vice president of policy and legal strategy at Inclusive Action for the City. Formerly known as LURN, the Los Angeles nonprofit supports low-income entrepreneurs through microlending and policy advocacy. At Public Counsel, Smith worked with attorney Katie McKeon and vendors on proposals to make legal sidewalk vending more accessible.',
+          description: 'Operating previously under the name LURN, Inclusive Action functions as a Los Angeles non-profit dedicated to advancing low-income business owners through micro-lending initiatives and policy advocacy. Smith serves as the organization’s vice president of policy and legal strategy while also acting as interim CEO. His involvement with local street vendors originated during his previous tenure at Public Counsel, where he collaborated with attorney Katie McKeon alongside community vendors to construct a comprehensive proposal advocating for street vending legalization.',
           status: 'Recording to be added',
           embedUrl: '',
           watchUrl: '',
           sources: [
-            { url: 'https://inclusiveaction.org/team-25/', text: 'Doug Smith’s Inclusive Action bio' }
+            { url: 'https://inclusiveaction.org/team-25/', text: 'Read Doug Smith’s Inclusive Action bio' }
           ]
         },
         {
           name: 'Ritu Mahajan Estes',
-          description: 'Ritu Mahajan Estes directs Public Counsel’s Community Development Project and has led multilingual legal services for low-income entrepreneurs in Los Angeles County. When the 2024 street vending settlement was announced, she explained that state law bars cities from restricting vendors based solely on neighborhood opposition or hostility toward their businesses.',
+          description: 'Estes currently leads Public Counsel’s Community Development Project, providing public-interest legal support. Following the 2024 street vending resolution, she emphasized that local pushback or commercial protectionism cannot legally serve as grounds to ban sidewalk merchants. Her broader efforts center on delivering multilingual legal assistance to lower-income entrepreneurs throughout Los Angeles County.',
           status: 'Recording to be added',
           embedUrl: '',
           watchUrl: '',
           sources: [
-            { url: 'https://publiccounsel.org/staff/ritu-estes/', text: 'Ritu Mahajan Estes’s Public Counsel bio' },
-            { url: 'https://publiccounsel.org/press-releases/street-vendors-secure-groundbreaking-settlement-with-city-of-la/', text: 'Her statement on the 2024 settlement' }
+            { url: 'https://publiccounsel.org/staff/ritu-estes/', text: 'Read Ritu Mahajan Estes’s Public Counsel bio' },
+            { url: 'https://publiccounsel.org/press-releases/street-vendors-secure-groundbreaking-settlement-with-city-of-la/', text: 'Read her statement on the 2024 settlement' }
           ]
         }
       ];
@@ -877,37 +887,54 @@
 
             <div class="matters-topics">
               <article>
-                <h3>Street vending brings communities together</h3>
+                <h3>Street vending brings communities together.</h3>
                 <p>
-                  A cart can be a regular stop for affordable food and a place where neighbors see each
-                  other. Moving it one block can mean a small detour for a customer and a loss of regulars
-                  for the vendor. In her study of the LA Street Vendor Campaign, Leigh-Anna Grace Hidalgo
-                  (2020) shows how Black and Latinx vendors built ties through shared experiences of
-                  policing. Organizing together gave them a way to shape the rules governing their work.
+                  Street vending in Los Angeles started out as a way to bring low-cost goods to distressed
+                  and struggling communities before it became more “trendy” and was then subject to
+                  surveillance and limitations placed upon it by lawmakers and people in power. In response
+                  to these limitations and illegalization, marginalized communities came together to fight
+                  for their rights. In her dissertation about the Los Angeles Street Vending Campaign, LeighAnna
+                  Grace Hidalgo argues that “parallel and intersecting experiences of criminalization and
+                  policing amongst Black and Latinx street vendors produced linkages and affective resonance
+                  between these respective groups” (Hidalgo, 2020). The community of street vendors is highly
+                  diverse, and the fight for its legalization has brought together different communities
+                  united by oppression. This type of organization allows marginalized communities to
+                  challenge the institutions and politicians that have historically and contemporarily
+                  excluded them from decision-making efforts.
                 </p>
               </article>
 
               <article>
-                <h3>Collective organizing challenges the logic of self-reliance</h3>
+                <h3>Street vending as an occupation that contradicts the neoliberal agenda.</h3>
                 <p>
-                  Political theorist Wendy Brown (2006) describes how neoliberalism treats each person
-                  as an entrepreneur responsible for managing their own risks. Street vendors face those
-                  risks directly when they buy ingredients, pay for equipment, or lose a day’s sales.
-                  Hidalgo (2020) also describes vendors as cultural workers who turn sidewalks and parks
-                  into places of community life and organizing. The campaign shows how people working
-                  for themselves can act together to change conditions no vendor can control alone.
+                  In her article “American Nightmare: Neoliberalism, Neoconservatism, and De-Democratization,”
+                  Wendy Brown argues that neoliberalism produces citizens that are individual entrepreneurs
+                  whose “moral autonomy is measured by their capacity for ‘self-care’” or the extent to which
+                  they can provide for themselves (Brown, 2006). Street vending is an occupation that
+                  contradicts the neoliberal vision of making a citizen that is purely self-interested and
+                  disconnected from others because it relies on communal efforts and serves the community.
+                  In their dissertation about the Los Angeles Street Vending Campaign, LeighAnna Grace Hidalgo
+                  argues that “street vendors are cultural workers who navigate sites of trauma while
+                  transforming parks and sidewalks into political and spiritual sites…” (Hidalgo, 2020).
+                  As street vendors are often located in struggling communities, they create more dynamic
+                  economics that promote sociality and bring oppressed communities together. This
+                  unionization directly threatens the neoliberal agenda.
                 </p>
               </article>
 
               <article>
-                <h3>Legalization can help vendors keep earning a living</h3>
+                <h3>Street vending legalization can alleviate poverty and benefit low-income communities.</h3>
                 <p>
-                  Inclusive Action’s approach to economic development starts with the people already
-                  working in a neighborhood and the barriers they identify (Inclusive Action for the
-                  City, n.d.). Decriminalization reduced the risk of criminal penalties. The cost of
-                  permits, paperwork, and compliant equipment can still put legal vending out of reach
-                  for some workers (Bennett et al., 2021). Making those requirements attainable can help
-                  vendors keep earning income in the neighborhoods they already serve.
+                  In their efforts to legalize sidewalk street vending, Inclusive Action has proposed an
+                  alternative plan to alleviate poverty and improve the quality of life for low-income Los
+                  Angeles residents that does not follow previous failed urban renewal initiatives. Instead,
+                  those that are most knowledgeable and directly impacted have led these campaigns for change
+                  such as entrepreneurs and small business owners themselves. By working with experts on these
+                  topics rather than using a top-down approach, alleviating poverty can be addressed in a way
+                  that emphasizes unity rather than expecting individuals to overcome poverty on their own.
+                  Street vending is an existing community that provides jobs for many people in low-income
+                  communities, and building upon existing communities like these rather than using entirely
+                  new urban reconstruction approaches will more likely benefit the working class community.
                 </p>
               </article>
             </div>
@@ -921,44 +948,75 @@
           className: 'section-org-history',
           html: `
             <div class="history-overview">
-              <h2>A History of Street Vending</h2>
-
-              <h3>Street trade before modern storefronts</h3>
-              <p>
-                Traveling merchants sold goods in town streets and across regions in ancient and medieval
-                societies. The National Association of Street Vendors of India (2012) traces that long
-                history and describes how modern vendors can face eviction and confiscation even where
-                customers rely on them for everyday purchases.
+              <h2>History of Street Vendors</h2>
+              <p class="history-question">
+                How did street vending become prevalent historically and in Los Angeles specifically?
               </p>
 
-              <h3>How vending took root in Los Angeles</h3>
+              <h3>Earliest Forms of Street Vendors</h3>
               <p>
-                Mexican tamale sellers and Chinese pushcart vendors were part of downtown LA’s street
-                trade by the late nineteenth century. Many worked near El Pueblo, where customers were
-                concentrated and carts could travel only so far. As early as the 1890s, the city tried to
-                limit where and when tamale sellers could operate (Elliott, 2015).
+                Street vending was one of the earliest forms of trade in many ancient societies, and it
+                became widely accepted as a regular form of commerce in medieval times. Traveling merchants
+                brought goods and culture from neighboring societies, enriching thriving cities with their
+                distinctive products and stories. In modern societies, however, street vendors face serious
+                challenges from authorities and complaints from the public. They are often blamed for
+                increased traffic, street violence, and the illegal sale of unregulated goods
+                (National Association of Street Vendors of India, 2012).
               </p>
 
-              <h3>Who was allowed to sell where</h3>
+              <h3>How Did Street Vendors Become Prevalent in Los Angeles?</h3>
               <p>
-                Early twentieth-century rules and enforcement treated vendors differently by race.
-                White vendors gained access to newer city-supported markets, while Chinese vendors were
-                pushed toward mobile selling and faced harassment from regulators and police (Elliott,
-                2015). Decades later, statewide decriminalization changed what penalties local authorities
-                could impose. Food permits and equipment requirements still shape who can enter the
-                permitted market (Chabrán, 2026).
+                In Southern California, and Los Angeles specifically, street vendors did not become
+                prevalent until the early 20th century. Los Angeles was largely an agricultural county
+                until the early 1900s, when Chinese and Mexican immigrants began opening street food
+                businesses in downtown LA. These early businesses were highly concentrated because vendors
+                had limited mobility and could not easily travel to smaller neighborhoods (Elliott, 2015).
+                This concentration also exposed vendors to oppression by authorities and to stricter
+                regulations, which limited their selling hours and their movement around the city.
+              </p>
+
+              <h3>The Racist Nature of Street Vendors Regulations and its Legalization</h3>
+              <p>
+                The earliest street food businesses were mostly run by Mexican and Chinese immigrants and
+                were concentrated in the crowded, unsanitary parts of downtown Los Angeles. Chinese
+                immigrants in particular were pushed into slums and segregated neighborhoods, which
+                eventually led to health concerns about the food they sold. This growing segregation
+                provoked violence against Chinese businesses and homes, and it led to racist regulations
+                that controlled white and non-white street vendors differently. White vendors were given
+                more mobility, promoted, and allowed to sell in organized markets in cleaner, wealthier
+                areas. Non-white vendors were marginalized and often denied the right to set up a stable
+                place to sell (Elliott, 2015). As the economy grew, the gap between white and non-white
+                vendors widened. Some early white vendors gradually became steady businesses with permanent
+                locations and joined larger markets with secure spaces to operate. Meanwhile, as cheap fast
+                food spread, marginalized non-white vendors faced greater challenges and were further shut
+                out of economic growth. This history clearly shows how neoliberal policies are fundamentally
+                racist and how racist regulations continue to reinforce the economic hardship of
+                marginalized racial groups.
+              </p>
+              <p>
+                Since the 2018 decriminalization law, street vendors can no longer be criminally prosecuted
+                for vending (Chabrán, 2026), but street food vendors are still required to have a permit that
+                ensures food safety. Despite the permit system, however, the vast majority of street vendors
+                have continued to operate without one.
               </p>
             </div>
 
-            <h2 class="organization-history">Organizers and the Fight for Legal Vending</h2>
+            <h2 class="organization-history">History of Organizations &amp; Key Individuals</h2>
+            <p>
+              Inclusive Action for the City and Public Counsel are two organizations that helped Los
+              Angeles street vendors turn years of neighborhood organizing into changes in the law. During
+              a 2022 lawsuit filed by two street vendors, Merlín Alvarado and Ruth Monroy, Inclusive Action
+              joined the vendors as a plaintiff and Public Counsel was one of the legal organizations that
+              represented them. The legal action contested LA’s broad restrictions on vending as improper
+              under state statutes, ultimately securing an agreement that eliminated prohibition zones
+              surrounding schools, swap meets, outdoor markets, and temporary gatherings while invalidating
+              previous citations and granting complete reimbursement to affected merchants.
+              <a href="https://publiccounsel.org/press-releases/street-vendors-secure-groundbreaking-settlement-with-city-of-la/">Read Public Counsel’s announcement of the settlement</a>.
+            </p>
             <p>
               Inclusive Action grew out of local work on economic inequality and became one of the
-              organizations behind the LA Street Vendor Campaign. In 2022, vendors Merlín Alvarado
-              and Ruth Monroy joined Inclusive Action and two other community organizations in suing
-              Los Angeles over restrictions they argued violated state law. Public Counsel was part of
-              their legal team. The 2024 settlement removed restrictions around places such as schools
-              and farmers’ markets and provided for canceling related citations and refunding fines
-              (Public Counsel, 2024).
+              organizations behind the LA Street Vendor Campaign. Here’s how neighborhood organizing
+              led to changes in city and state law and how the work continued once permits became available.
             </p>
 
             <ol class="timeline" role="list">
@@ -1044,23 +1102,22 @@
             <h2>References</h2>
 
             <ul class="works-cited" role="list">
-              <li>Bennett, C., Philipson, J., Cummings, S., Smith, D., McKeon, K., &amp; Payette, B. (2021). <cite>Unfinished business: How food regulations starve sidewalk vendors of opportunity and what can be done to finish the legalization of street food</cite>. UCLA School of Law Community Economic Development Clinic and Public Counsel. <a href="https://inclusiveaction.org/wp-content/uploads/2025/07/Unfinished_Business_Report_6_2021.pdf">https://inclusiveaction.org/wp-content/uploads/2025/07/Unfinished_Business_Report_6_2021.pdf</a></li>
-              <li>Brown, W. (2006). American nightmare: Neoliberalism, neoconservatism, and de-democratization. <cite>Political Theory, 34</cite>(6), 690–714. <a href="https://doi.org/10.1177/0090591706293016">https://doi.org/10.1177/0090591706293016</a></li>
-              <li>Chabrán, G. (2026, September 13). <cite>Street vending 101: What’s actually legal in LA</cite>. The LA Local. <a href="https://thelalocal.org/los-angeles-city/street-vending-101-whats-actually-legal-in-la/">https://thelalocal.org/los-angeles-city/street-vending-101-whats-actually-legal-in-la/</a></li>
-              <li>City of Los Angeles, Office of the City Clerk. (2018). <cite>Sidewalk vending program, Council File 13-1493-S5</cite>. Council File Management System. <a href="https://cityclerk.lacity.org/lacityclerkconnect/index.cfm?cfnumber=13-1493-S5&amp;fa=ccfi.viewrecord">https://cityclerk.lacity.org/lacityclerkconnect/index.cfm?cfnumber=13-1493-S5&amp;fa=ccfi.viewrecord</a></li>
-              <li>Elliott, F. (2015, July 22). <cite>The history and politics of street food in Los Angeles</cite>. Eater. <a href="https://www.eater.com/2015/7/22/9014483/history-and-politics-of-street-food-los-angeles">https://www.eater.com/2015/7/22/9014483/history-and-politics-of-street-food-los-angeles</a></li>
-              <li>Hidalgo, L.-A. G. (2020). <cite>The Los Angeles Street Vending Campaign: Visual narratives of contested urban terrains</cite> [Doctoral dissertation, University of California, Los Angeles]. eScholarship. <a href="https://escholarship.org/uc/item/8gf121br">https://escholarship.org/uc/item/8gf121br</a></li>
-              <li>Inclusive Action for the City. (n.d.). <cite>About</cite>. <a href="https://inclusiveaction.org/about/">https://inclusiveaction.org/about/</a></li>
-              <li>Los Angeles County Department of Economic Opportunity. (n.d.). <cite>State legislation</cite>. <a href="https://opportunity.lacounty.gov/state-legislation-sidewalk-vending/">https://opportunity.lacounty.gov/state-legislation-sidewalk-vending/</a></li>
-              <li>National Association of Street Vendors of India. (2012, October 21). <cite>Overview of street vendors – A little history</cite>. <a href="https://nasvinet.org/overview-of-street-vendors-a-little-history/">https://nasvinet.org/overview-of-street-vendors-a-little-history/</a></li>
-              <li>Public Counsel. (2024, July 19). <cite>Street vendors secure groundbreaking settlement with City of L.A., ending discriminatory vending restrictions and reimbursing citations</cite> [Press release]. <a href="https://publiccounsel.org/press-releases/street-vendors-secure-groundbreaking-settlement-with-city-of-la/">https://publiccounsel.org/press-releases/street-vendors-secure-groundbreaking-settlement-with-city-of-la/</a></li>
-              <li>Small Business Anti-Displacement Network. (2022, September 2). <cite>LA Street Vendor Campaign – Los Angeles, California</cite>. <a href="https://antidisplacement.org/profile/los-angeles-california-2/">https://antidisplacement.org/profile/los-angeles-california-2/</a></li>
-              <li>Smith, D. (2024, August 26). Street vendors can help LA chart the way forward after historic legal settlement — here’s how. <cite>Inclusive Action for the City</cite>. <a href="https://inclusiveaction.org/blog/street-vendors-can-help-la-chart-the-way-forward-after-historic-legal-settlement-heres-how/">https://inclusiveaction.org/blog/street-vendors-can-help-la-chart-the-way-forward-after-historic-legal-settlement-heres-how/</a></li>
+              <li>Bennett, C., Philipson, J., Cummings, S., Smith, D., McKeon, K., &amp; Payette, B. (2021). <i>Unfinished business: How food regulations starve sidewalk vendors of opportunity and what can be done to finish the legalization of street food</i>. UCLA School of Law Community Economic Development Clinic; Public Counsel. <a href="https://inclusiveaction.org/wp-content/uploads/2025/07/Unfinished_Business_Report_6_2021.pdf">https://inclusiveaction.org/wp-content/uploads/2025/07/Unfinished_Business_Report_6_2021.pdf</a></li>
+              <li>Brown, W. (2006). American nightmare: Neoliberalism, neoconservatism, and de-democratization. <i>Political Theory, 34</i>(6), 690–714. <a href="https://sxpolitics.org/wp-content/uploads/2018/05/Wendy-Brown-American-Nightmare.pdf">https://sxpolitics.org/wp-content/uploads/2018/05/Wendy-Brown-American-Nightmare.pdf</a></li>
+              <li>Chabrán, G. (2026, September 13). <i>Street vending 101: What’s actually legal in LA</i>. The LA Local. <a href="https://thelalocal.org/los-angeles-city/street-vending-101-whats-actually-legal-in-la/">https://thelalocal.org/los-angeles-city/street-vending-101-whats-actually-legal-in-la/</a></li>
+              <li>City of Los Angeles, Office of the City Clerk. (2018). <i>Sidewalk vending program, Council File 13-1493-S5</i>. Council File Management System. <a href="https://cityclerk.lacity.org/lacityclerkconnect/index.cfm?cfnumber=13-1493-S5&amp;fa=ccfi.viewrecord">https://cityclerk.lacity.org/lacityclerkconnect/index.cfm?cfnumber=13-1493-S5&amp;fa=ccfi.viewrecord</a></li>
+              <li>Elliott, F. (2015, July 22). <i>The history and politics of street food in Los Angeles</i>. Eater. <a href="https://www.eater.com/2015/7/22/9014483/history-and-politics-of-street-food-los-angeles">https://www.eater.com/2015/7/22/9014483/history-and-politics-of-street-food-los-angeles</a></li>
+              <li>Hidalgo, L. G. (2020). <i>The Los Angeles Street Vending Campaign: Visual narratives of contested urban terrains</i> (Publication No. 27997567) [Doctoral dissertation, University of California, Los Angeles]. ProQuest Dissertations &amp; Theses. <a href="https://www.proquest.com/docview/2418137809">https://www.proquest.com/docview/2418137809</a></li>
+              <li>Inclusive Action for the City. (n.d.). <i>About</i>. <a href="https://inclusiveaction.org/about/">https://inclusiveaction.org/about/</a></li>
+              <li>Los Angeles County Department of Economic Opportunity. (n.d.). <i>State legislation</i>. <a href="https://opportunity.lacounty.gov/state-legislation-sidewalk-vending/">https://opportunity.lacounty.gov/state-legislation-sidewalk-vending/</a></li>
+              <li>National Association of Street Vendors of India. (2012, October 21). <i>Overview of street vendors – A little history</i>. <a href="https://nasvinet.org/overview-of-street-vendors-a-little-history/">https://nasvinet.org/overview-of-street-vendors-a-little-history/</a></li>
+              <li>Small Business Anti-Displacement Network. (2022, September 2). <i>LA Street Vendor Campaign – Los Angeles, California</i>. <a href="https://antidisplacement.org/profile/los-angeles-california-2/">https://antidisplacement.org/profile/los-angeles-california-2/</a></li>
+              <li>Smith, D. (2024, August 26). Street vendors can help LA chart the way forward after historic legal settlement — here’s how. <i>Inclusive Action for the City</i>. <a href="https://inclusiveaction.org/blog/street-vendors-can-help-la-chart-the-way-forward-after-historic-legal-settlement-heres-how/">https://inclusiveaction.org/blog/street-vendors-can-help-la-chart-the-way-forward-after-historic-legal-settlement-heres-how/</a></li>
             </ul>
 
             <dl>
-              <dt>Interviews</dt>
-              <dd>Doug Smith · Inclusive Action for the City<br>Ritu Mahajan Estes · Public Counsel</dd>
+              <dt>Interview</dt>
+              <dd>Doug Smith · Inclusive Action</dd>
 
               <dt>Project</dt>
               <dd>Discussion Group 1O · Teaching Assistant: Lucia Alvarez · Course Instructor: Professor Robin D. G. Kelley · Department of History, UCLA</dd>
