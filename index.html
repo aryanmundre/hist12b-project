@@ -239,6 +239,13 @@
       line-height: 1.65;
     }
 
+    section.block p.section-byline {
+      margin-top: 1.35rem;
+      font-family: var(--label);
+      font-size: .875rem;
+      font-weight: 700;
+    }
+
     section.block small,
     section.block dt {
       font-family: var(--label);
@@ -577,6 +584,8 @@
       <div class="interview-description">
         <h3></h3>
         <p></p>
+        <div class="interview-links"></div>
+        <p class="section-byline"></p>
       </div>
     </article>
   </template>
@@ -591,6 +600,7 @@
           status: 'Recording to be added',
           embedUrl: 'https://www.youtube-nocookie.com/embed/ZoO5n50o9Ws',
           watchUrl: 'https://www.youtube.com/watch?v=ZoO5n50o9Ws',
+          byline: 'By Avalon Dwight, Willow Stromer, Kylee Keast, Julia Saleh, Jacob Hamic, and Christian Gonzalez',
           sources: [
             { url: 'doug-smith-transcript.html', text: 'Read Doug Smith’s transcript excerpts and notes' },
             { url: 'https://inclusiveaction.org/team-25/', text: 'Read Doug Smith’s Inclusive Action bio' }
@@ -602,6 +612,7 @@
           status: 'Recording to be added',
           embedUrl: 'https://www.youtube-nocookie.com/embed/AHa1I2rFWCU?start=2',
           watchUrl: 'https://www.youtube.com/watch?v=AHa1I2rFWCU&t=2s',
+          byline: 'By Erene Shaker, Annie Chen, Ava Poteat, Jubal Hauschildt, Karan Sachdeva, Mehal Mittal, and Olivia Martini',
           sources: [
             { url: 'ritu-mahajan-estes-transcript.html', text: 'Read Ritu Mahajan Estes’s transcript' },
             { url: 'https://publiccounsel.org/staff/ritu-estes/', text: 'Read Ritu Mahajan Estes’s Public Counsel bio' },
@@ -730,6 +741,7 @@
                 <a href="#org-history">Explore the organization’s history</a>
                 <a href="#voices">Jump to interviews</a>
               </div>
+              <p class="section-byline">By Abhi Tejomurtula</p>
             </div>
           `
         },
@@ -795,6 +807,7 @@
                 </p>
               </article>
             </div>
+            <p class="section-byline">By Mary Oswald</p>
           `
         },
         {
@@ -856,6 +869,7 @@
                 ensures food safety. Despite the permit system, however, the vast majority of street vendors
                 have continued to operate without one.
               </p>
+              <p class="section-byline">By Julia Zhang</p>
             </div>
 
             <h2 class="organization-history">History of Organizations &amp; Key Individuals</h2>
@@ -875,6 +889,7 @@
               organizations behind the LA Street Vendor Campaign. Here’s how neighborhood organizing
               led to changes in city and state law and how the work continued once permits became available.
             </p>
+            <p class="section-byline">By Ninad Moholkar</p>
 
             <ol class="timeline" role="list">
               <li>
@@ -936,6 +951,7 @@
                 </div>
               </li>
             </ol>
+            <p class="section-byline">By Aryan Mundre</p>
           `
         },
         {
@@ -947,6 +963,7 @@
           html: `
             <h2>Interviews</h2>
             <div class="interview-grid"></div>
+            <p class="section-byline">By Yujin Baik</p>
           `
         },
         {
@@ -971,6 +988,7 @@
               <li>Small Business Anti-Displacement Network. (2022, September 2). <i>LA Street Vendor Campaign – Los Angeles, California</i>. <a href="https://antidisplacement.org/profile/los-angeles-california-2/">https://antidisplacement.org/profile/los-angeles-california-2/</a></li>
               <li>Smith, D. (2024, August 26). Street vendors can help LA chart the way forward after historic legal settlement — here’s how. <i>Inclusive Action for the City</i>. <a href="https://inclusiveaction.org/blog/street-vendors-can-help-la-chart-the-way-forward-after-historic-legal-settlement-heres-how/">https://inclusiveaction.org/blog/street-vendors-can-help-la-chart-the-way-forward-after-historic-legal-settlement-heres-how/</a></li>
             </ul>
+            <p class="section-byline">By Aryan Mundre</p>
 
             <dl>
               <dt>Interview</dt>
@@ -978,6 +996,9 @@
 
               <dt>Project</dt>
               <dd>Discussion Group 1O · Teaching Assistant: Lucia Alvarez · Course Instructor: Professor Robin D. G. Kelley · Department of History, UCLA</dd>
+
+              <dt>Website</dt>
+              <dd><strong>By Aryan Mundre, Abhi Tejomurtula, Julia Zhang, and Brian Li</strong></dd>
             </dl>
           `
         }
@@ -1022,12 +1043,13 @@
       const interviewGrid = content.querySelector('.interview-grid');
       const interviewTemplate = document.getElementById('interview-card');
 
-      INTERVIEWS.forEach(({ name, description, status, embedUrl, watchUrl, sources }) => {
+      INTERVIEWS.forEach(({ name, description, status, embedUrl, watchUrl, byline, sources }) => {
         const card = interviewTemplate.content.cloneNode(true);
         const videoWindow = card.querySelector('.interview-window');
-        const caption = card.querySelector('.interview-description');
+        const links = card.querySelector('.interview-links');
         card.querySelector('h3').textContent = name;
         card.querySelector('p').textContent = description;
+        card.querySelector('.section-byline').textContent = byline;
         videoWindow.querySelector('small').textContent = status;
 
         if (embedUrl) {
@@ -1046,14 +1068,14 @@
           const link = document.createElement('a');
           link.href = watchUrl;
           link.textContent = `Watch the ${name} interview on YouTube`;
-          caption.appendChild(link);
+          links.appendChild(link);
         }
 
         sources.forEach(({ url, text }) => {
           const link = document.createElement('a');
           link.href = url;
           link.textContent = text;
-          caption.appendChild(link);
+          links.appendChild(link);
         });
 
         interviewGrid.appendChild(card);
