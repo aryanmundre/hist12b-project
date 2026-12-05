@@ -589,9 +589,10 @@
           name: 'Doug Smith',
           description: 'Operating previously under the name LURN, Inclusive Action functions as a Los Angeles non-profit dedicated to advancing low-income business owners through micro-lending initiatives and policy advocacy. Smith serves as the organization’s vice president of policy and legal strategy while also acting as interim CEO. His involvement with local street vendors originated during his previous tenure at Public Counsel, where he collaborated with attorney Katie McKeon alongside community vendors to construct a comprehensive proposal advocating for street vending legalization.',
           status: 'Recording to be added',
-          embedUrl: '',
-          watchUrl: '',
+          embedUrl: 'https://www.youtube-nocookie.com/embed/ZoO5n50o9Ws',
+          watchUrl: 'https://www.youtube.com/watch?v=ZoO5n50o9Ws',
           sources: [
+            { url: 'doug-smith-transcript.html', text: 'Read Doug Smith’s transcript excerpts and notes' },
             { url: 'https://inclusiveaction.org/team-25/', text: 'Read Doug Smith’s Inclusive Action bio' }
           ]
         },
@@ -599,9 +600,10 @@
           name: 'Ritu Mahajan Estes',
           description: 'Estes currently leads Public Counsel’s Community Development Project, providing public-interest legal support. Following the 2024 street vending resolution, she emphasized that local pushback or commercial protectionism cannot legally serve as grounds to ban sidewalk merchants. Her broader efforts center on delivering multilingual legal assistance to lower-income entrepreneurs throughout Los Angeles County.',
           status: 'Recording to be added',
-          embedUrl: 'https://player.vimeo.com/video/1252805214?h=f34fd9bd57&autopause=0&player_id=0&app_id=58479',
-          watchUrl: '',
+          embedUrl: 'https://www.youtube-nocookie.com/embed/AHa1I2rFWCU?start=2',
+          watchUrl: 'https://www.youtube.com/watch?v=AHa1I2rFWCU&t=2s',
           sources: [
+            { url: 'https://docs.google.com/document/d/15xi7_W_9kWdUtGE3CUk2pP4vIERXs3P4jlTeghBgU5U/edit?tab=t.0', text: 'Read Ritu Mahajan Estes’s transcript (Google Docs)' },
             { url: 'https://publiccounsel.org/staff/ritu-estes/', text: 'Read Ritu Mahajan Estes’s Public Counsel bio' },
             { url: 'https://publiccounsel.org/press-releases/street-vendors-secure-groundbreaking-settlement-with-city-of-la/', text: 'Read her statement on the 2024 settlement' }
           ]
@@ -1043,7 +1045,7 @@
         if (watchUrl) {
           const link = document.createElement('a');
           link.href = watchUrl;
-          link.textContent = `Watch the ${name} interview on the video host`;
+          link.textContent = `Watch the ${name} interview on YouTube`;
           caption.appendChild(link);
         }
 
